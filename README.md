@@ -30,6 +30,8 @@
 
 > 全程由游戏内置 WebGL2 引擎实时逐帧渲染，无任何外部素材与 CG 替身。
 
+[点击前往Bilibili查看4K60帧版](https://www.bilibili.com/video/BV1SByTzvEof/)
+
 https://github.com/user-attachments/assets/c0f5dc5d-bdf9-4910-8319-9f0f39f4b3f7
 
 ---
