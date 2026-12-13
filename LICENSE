@@ -1,0 +1,64 @@
+《月满苍澜》（Canglan Moon）许可条款
+
+版权所有：wangshengithub（https://github.com/wangshengithub）
+Copyright © 2026 wangshengithub. All rights reserved.
+
+这份许可管的是本仓库里的东西：游戏《月满苍澜》的单文件 index.html，连同它的程序、剧本、美术、音乐、音效、界面和文字，以及仓库里的截图。
+游戏里内嵌的 three.js 与三份字体不归这份许可管，见第四节。
+
+一、你可以做的（不用另行征求同意，也不用付费）
+
+1. 下载本作，在自己的电脑上玩。
+2. 录制游戏画面、截图、直播，制作视频、攻略与评论，发布到任何平台。靠平台广告、创作激励、观众打赏拿到的收入不算商用。
+3. 把没有改动过的 index.html 原样分享给别人：不收任何费用，并告诉对方本作出自哪里（https://canglanmoon.pages.dev/ 或本仓库）。
+4. 向别人推荐本作，链接到本仓库和在线版。
+
+二、你不可以做的
+
+1. 把本作或它的任何一部分拿去卖，或者用于以营利为目的的场合，比如收费下载、打包进收费的软件、课程或会员、当作商品或服务的赠品、放到收费平台上运营。
+2. 改动游戏程序或剧本之后对外发布。
+3. 从游戏里拆出美术、音乐、音效、剧本、文字这些本作自己的素材，单独发布，或者放进别的作品里发布。
+4. 去掉或改动游戏里的署名、版权说明和第三方许可。
+5. 以本作或 wangshengithub 的名义发布别的东西，或者声称本作是你做的。
+
+三、想要别的用途
+
+超出第一节范围的用途，请先到本仓库的 Issues 里说明你的打算，得到同意再做。
+源代码目前没有公开。公开之后按那时另行公布的许可，见 README 的「捐赠与开源计划」。
+
+四、内嵌的第三方内容
+
+游戏文件里内嵌着 three.js 与三份字体（霞鹜文楷、思源宋体、马善政楷书）的子集。它们不属于本作，各自按自己的许可（MIT 许可、SIL Open Font License 1.1）使用，全文见 THIRD_PARTY_LICENSES.md。你取出它们、按那些许可使用，不受这份许可第二节的限制。
+
+五、不设担保
+
+本作按「现状」提供，不附带任何形式的担保。因使用或无法使用本作造成的任何损失，作者不承担责任。
+
+六、你自己的东西
+
+你录的视频、写的攻略和评论归你自己。
+
+
+Summary in English
+
+Copyright © 2026 wangshengithub. All rights reserved.
+
+You may, free of charge and without asking first:
+- download and play the game;
+- record, stream and publish gameplay videos and screenshots (ad revenue, creator funds and tips from viewers are fine);
+- share the unmodified index.html as-is, at no charge, crediting https://canglanmoon.pages.dev/ or this repository;
+- link to this repository and the online version.
+
+You may not:
+- sell the game or use it commercially (paid downloads, bundling into paid software, courses or memberships, using it as a paid perk, running it on a paid platform);
+- distribute modified versions of the game or its story;
+- extract and distribute the game's own art, music, sound, story or text, on their own or inside other works;
+- remove or alter the credits, copyright notices and third-party licenses;
+- claim the game as your own.
+
+For any other use, please open an issue in this repository first.
+The source code has not been released yet; it will be published under a separate license (see README).
+
+The embedded three.js and the three embedded fonts are not covered by this license. They remain under their own licenses (MIT, SIL Open Font License 1.1); see THIRD_PARTY_LICENSES.md.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
