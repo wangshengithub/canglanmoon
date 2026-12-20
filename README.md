@@ -46,7 +46,7 @@ https://github.com/user-attachments/assets/36dd310c-a789-40af-a1b8-5950df81eb2a
 | :---: | :--- | :---: | :--- |
 | **无缝大陆** | **4096 × 4096** 整块连绵体素大陆 | **区域与地标** | **12** 大区域 · **49** 处手工地标 · **15** 座传送阵 |
 | **宏大剧本** | **11** 章主线 · **59** 件支线 · **459** 段剧情 | **人物与结局** | **5** 位可攻略男主 · **202** 具名人物 · **14** 种结局 |
-| **修仙武学** | **8** 大境界 **24** 级 · **24** 招四品武学 | **丹器生活** | **44** 张配方 · **37** 味灵草 · **20** 种鱼 · **3** 大节庆 |
+| **修仙武学** | **8** 大境界 **24** 级 · **24** 招四品武学 | **丹器生活** | **44** 张配方 · **37** 味灵草 · **20** 种鱼 · **3** 大节庆 · **8** 编图鉴 **499** 条 |
 | **衣橱洞府** | **16** 套衣裳 · **8** 发式 · **12** 配饰 · **29** 家具 | **程序化音画** | **21** 首实时合成配乐 · **116** 样音效 · **55** 枚成就 |
 
 ---
@@ -186,7 +186,7 @@ https://github.com/user-attachments/assets/36dd310c-a789-40af-a1b8-5950df81eb2a
 
 - **World**: A seamless 4096 × 4096 voxel continent spanning 12 regions, 49 hand-crafted landmarks, and 15 fast-travel portals.
 - **Story & RPG**: 11 main chapters, 59 side quests, 459 scripted scenes, 202 named characters, 5 romanceable leads, and 14 endings (Simplified Chinese only).
-- **Gameplay**: Sword-riding flight, lightness gliding, 24 martial arts skills, alchemy, forging, fishing, housing, seasonal festivals, wardrobe customization, and a photo mode — with auto-combat and story difficulty for relaxed play.
+- **Gameplay**: Sword-riding flight, lightness gliding, 24 martial arts skills, alchemy, forging, fishing, housing, seasonal festivals, wardrobe customization, a photo mode, and an eight-volume codex of 499 entries — with auto-combat and story difficulty for relaxed play.
 - **Play Now**: Open **[canglanmoon.pages.dev](https://canglanmoon.pages.dev/)** in desktop Chrome or Edge, or download `index.html` and double-click it locally (zero network requests, zero external assets).
 - **Cost & Open-Source Roadmap**: Completely free with no ads or IAPs. Created by **GLM5.4** and directed/produced/play-tested by **wangshengithub** (no team, no outsourcing, no purchased assets; ~18 billion tokens, ~US$4,800 in API costs). At **¥5,000** in cumulative donations (or **2,000 Stars**), full source code will be released under **PolyForm Noncommercial 1.0.0**; at **¥20,000**, it transitions to **MIT**. Until then, all rights are reserved — see [LICENSE](LICENSE).
 
