@@ -32,16 +32,11 @@
 
 **[点击前往 B 站观看 4K60 帧超清版](https://www.bilibili.com/video/BV1WzU5zXEjm/)**
 
-<!-- =========================================================================
-  [在此嵌入可直接播放的 MV / 预告片]
-  操作步骤（GitHub 原生播放器）：
-  1. 在 GitHub 网页端编辑本 README（或打开任意 Issue 输入框）；
-  2. 将本地压制好的视频文件直接拖入输入框：
-     - GitHub Pro 账号：拖入 D:\canglanmoon-mv\out\月满苍澜-MV-GitHub版-46MB.mp4（4分33秒完整MV）
-     - GitHub 免费账号：拖入 D:\canglanmoon-mv\out\月满苍澜-超音速预告-GitHub免费版-9MB.mp4（64秒超音速预告）
-  3. 用 GitHub 自动生成的 https://github.com/user-attachments/assets/... 链接替换本注释即可原地直接播放。
-  4. 64 秒一镜到底预告片的 4K60 版：https://www.bilibili.com/video/BV1SByTzvEof/
-========================================================================= -->
+
+
+https://github.com/user-attachments/assets/36dd310c-a789-40af-a1b8-5950df81eb2a
+
+
 
 ---
 
